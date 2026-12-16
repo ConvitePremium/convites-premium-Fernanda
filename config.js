@@ -90,7 +90,7 @@ window.CONFIG = {
   // A posição pode ser alterada no editor ?editor=1.
   botoesVoltar: {
     presentes: { mostrarTexto:false, posicao: {"left":20.928453224840258,"top":81.29852162705043,"width":57.0447284345048,"height":5.498504068029965} },
-    dresscode: { mostrarTexto:false, posicao: {"left":21.080191693290736,"top":88.49654666744279,"width":61.50799346046326,"height":5.884924764425986} },
+    dresscode: { mostrarTexto:false, posicao: {"left":21.080191693290736,"top":80.55639272575436,"width":56.39617237420128,"height":4.849249839137423} },
     manual: { mostrarTexto:false, posicao: {"left":23.738329298123002,"top":84.58400402206924,"width":50.87539624101438,"height":4.849254228892544} },
   },
 
@@ -106,6 +106,7 @@ window.CONFIG = {
         dress: { left:24.824278030151756, top:69.69506170986054, width:19.88498714556709, height:10.111048908281072 },
         manual: { left:54.1922910711663, top:69.77626153442851, width:20.99838071585463, height:9.90929636464264 }
   },
+
    
   // ----- CONTAGEM REGRESSIVA ---------------------------------------------
   // Formato da data: ANO-MÊS-DIAT HORA:MINUTO:SEGUNDO (sem espaço antes do T).
