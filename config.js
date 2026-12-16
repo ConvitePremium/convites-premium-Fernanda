@@ -61,8 +61,8 @@ window.CONFIG = {
   // posicao: ajuste pelo editor visual (?editor=1), escolhendo “PIX (copiar chave)”.
   pix: {
     ativo: true,
-    chave: "67992179330", // Preencha com a chave Pix da Fernanda
-    posicao: {"left":23.34312475039936,"top":50.99654886232034,"width":53.32267434604633,"height":4.977906573192977}
+    chave: "67992179330",
+    posicao: {"left":38.06517883885783,"top":65.8411993794291,"width":48.00638353634186,"height":4.517610020652041}
   },
 
   // ----- TEXTOS DOS BOTÕES -----------------------------------------------
@@ -89,8 +89,9 @@ window.CONFIG = {
   // mostrarTexto: true mostra “Voltar”; false deixa apenas a área clicável.
   // A posição pode ser alterada no editor ?editor=1.
   botoesVoltar: {
-    presentes: { mostrarTexto:false, posicao: {"left":26.040274311102237,"top":73.12821282445887,"width":47.23002570886582,"height":5.843731969629566} },
-    manual: { mostrarTexto:false, posicao: {"left":29.054620107827475,"top":83.54832909678068,"width":41.87858800918531,"height":6.345230096477161} }
+    presentes: { mostrarTexto:false, posicao: {"left":20.928453224840258,"top":81.29852162705043,"width":57.0447284345048,"height":5.498504068029965} },
+    dresscode: { mostrarTexto:false, posicao: {"left":21.080191693290736,"top":88.49654666744279,"width":61.50799346046326,"height":5.884924764425986} },
+    manual: { mostrarTexto:false, posicao: {"left":23.738329298123002,"top":84.58400402206924,"width":50.87539624101438,"height":4.849254228892544} },
   },
 
   // ----- POSIÇÃO DOS BOTÕES NA TELA PRINCIPAL ----------------------------
@@ -99,13 +100,13 @@ window.CONFIG = {
   //   left/top: canto superior esquerdo do botão
   //   width/height: tamanho do botão
     hotspots: {
-        confirm: { left:28.516778715855363, top:59.890661061961694, width:15.963035699920129, height:8.57238650880756 },
-        map: { left:55.826596631349275, top:60.12075864907507, width:15.611963461541478, height:8.522989476077747 },
-        gift: { left:28.837639763258945, top:73.34357847308002, width:16.091044953075077, height:8.643484137471408 },
-        dress: { left:42, top:85, width:16, height:8.5 },
-        manual: { left:55.41912501186119, top:73.45866029328671, width:16.29551467651757, height:8.528402317264716 }
+        confirm: { left:10.727631975639706, top:54.482135964370855, width:20.461432015814697, height:9.492988393399669 },
+        map: { left:39.87770860219592, top:54.71225111050471, width:20.723784547803458, height:10.134033994603698 },
+        gift: { left:68.09643506577493, top:54.356237034327236, width:20.99838071585463, height:10.139446835790666 },
+        dress: { left:24.824278030151756, top:69.69506170986054, width:19.88498714556709, height:10.111048908281072 },
+        manual: { left:54.1922910711663, top:69.77626153442851, width:20.99838071585463, height:9.90929636464264 }
   },
-
+   
   // ----- CONTAGEM REGRESSIVA ---------------------------------------------
   // Formato da data: ANO-MÊS-DIAT HORA:MINUTO:SEGUNDO (sem espaço antes do T).
   // Exemplo: "2026-10-03T16:00:00"
